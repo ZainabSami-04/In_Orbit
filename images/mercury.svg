@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+<defs>
+ <radialGradient id="space"><stop stop-color="#1c2b40"/><stop offset="1" stop-color="#07111d"/></radialGradient>
+ <radialGradient id="planet" cx="32%" cy="27%" r="75%"><stop stop-color="#c9c7be"/><stop offset=".52" stop-color="#8b8b86"/><stop offset="1" stop-color="#484944"/></radialGradient>
+ <clipPath id="clip"><circle cx="110" cy="110" r="76"/></clipPath>
+ <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="220" height="220" fill="url(#space)"/>
+<circle cx="110" cy="110" r="83" fill="#8b8b86" opacity=".23" filter="url(#glow)"/>
+<circle cx="110" cy="110" r="76" fill="url(#planet)"/>
+<g clip-path="url(#clip)"><circle cx="82" cy="75" r="13" fill="#514f4a" opacity=".45"/><circle cx="80" cy="73" r="7.15" fill="#d9d6cc" opacity=".24"/><circle cx="135" cy="111" r="8" fill="#514f4a" opacity=".45"/><circle cx="133" cy="109" r="4.4" fill="#d9d6cc" opacity=".24"/><circle cx="101" cy="151" r="11" fill="#514f4a" opacity=".45"/><circle cx="99" cy="149" r="6.050000000000001" fill="#d9d6cc" opacity=".24"/><circle cx="164" cy="64" r="6" fill="#514f4a" opacity=".45"/><circle cx="162" cy="62" r="3.3000000000000003" fill="#d9d6cc" opacity=".24"/><circle cx="57" cy="126" r="5" fill="#514f4a" opacity=".45"/><circle cx="55" cy="124" r="2.75" fill="#d9d6cc" opacity=".24"/><circle cx="153" cy="165" r="9" fill="#514f4a" opacity=".45"/><circle cx="151" cy="163" r="4.95" fill="#d9d6cc" opacity=".24"/><circle cx="116" cy="45" r="5" fill="#514f4a" opacity=".45"/><circle cx="114" cy="43" r="2.75" fill="#d9d6cc" opacity=".24"/></g>
+<circle cx="110" cy="110" r="76" fill="none" stroke="#f3e6c8" opacity=".3"/>
+<ellipse cx="78" cy="67" rx="25" ry="15" fill="#fff" opacity=".1"/>
+<text x="110" y="207" text-anchor="middle" fill="#f3e6c8" font-family="sans-serif" font-size="10" letter-spacing="2">MERCURY</text>
+</svg>
